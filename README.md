@@ -113,18 +113,45 @@ O agente apresenta os riscos identificados no cenário fictício, considerando i
 
 ## Como Executar
 
-O projeto utiliza o DIO Agent integrado ao Hermes.
+O projeto utiliza o **DIO Agent integrado ao Hermes**, que funciona como harness para executar o agente e interpretar as instruções, conhecimentos e skills definidos nos arquivos do projeto.
 
-Para executar:
+### Pré-requisitos
 
-1. Clone o repositório.
-2. Instale e configure o Hermes seguindo a documentação oficial.
-3. Abra o terminal do VS Code na pasta raiz do projeto.
-4. Execute o comando `hermes`.
-5. Interaja com o agente e solicite análises utilizando a skill de Segurança da Informação.
+- Python instalado.
+- Hermes Agent instalado e configurado.
+- Visual Studio Code.
 
-**Documentação e repositório base:**
+### Passo a passo
+
+1. Clone o repositório ou baixe o projeto.
+2. Abra a pasta do projeto no Visual Studio Code.
+3. Abra o terminal integrado do VS Code.
+4. Certifique-se de que o terminal está na pasta raiz do projeto, onde se encontra o arquivo `AGENTS.md`.
+5. Execute o comando:
+
+```powershell
+hermes
+```
+
+6. Após a inicialização, envie suas solicitações ao agente.
+
+### Exemplo de utilização
+
+```text
+Atue como um mentor de Segurança da Informação.
+
+Analise o código de uma aplicação Python,
+identifique possíveis vulnerabilidades e explique
+os riscos envolvidos.
+
+Considere impacto, probabilidade e severidade.
+
+Antes de recomendar alterações, procure entender
+o contexto da aplicação e apresente orientações
+de correção de maneira didática.
+```
+
+### Documentação e repositório base
 
 - [DIO Agent – GitHub](https://github.com/digitalinnovationone/dio-agent)
 - [Hermes Agent – Documentação](https://hermes-agent.nousresearch.com/)
-
